@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- My Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">Page Ni Ninskie.</div>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle Theme">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <button class="hamburger" aria-label="Toggle sidebar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- My Sidebar Navigation -->
+    <aside class="sidebar">
+        <button class="close-btn" aria-label="Close sidebar">&times;</button>
+        <nav class="sidebar-nav">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#video">Featured Video</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </aside>
+
+    <!-- My Overlay for sidebar -->
+    <div class="sidebar-overlay"></div>
+
+    <!-- My Hero Section with Parallax -->
+    <section id="hero" class="hero">
+        <div class="parallax-background" style="background-image: url('images/Hero.jpg')"></div>
+        <div class="hero-content">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Exploring Event-Driven Programming & Interactive Design</p>
+            <button class="cta-button">Get Started</button>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- My About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a web developer passionate about creating interactive and engaging user experiences. 
+                        This portfolio showcases my skills in event-driven programming, responsive design, 
+                        and modern web technologies.</p>
+                    <p>With a focus on JavaScript and event handling, 
+                        I create websites that respond intuitively to user interactions and provide smooth, 
+                        delightful experiences.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/Profile.jpg" alt="Profile Picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/Ecommerce.jpg')"></div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A fully functional e-commerce site with event-driven shopping cart and product filtering.</p>
+                        <button class="project-btn">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/Weather.jpg')"></div>
+                    <div class="project-content">
+                        <h3>Weather Dashboard</h3>
+                        <p>Real-time weather app with location-based events and dynamic UI updates.</p>
+                        <button class="project-btn">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/Task-Manager.jpg')"></div>
+                    <div class="project-content">
+                        <h3>Task Manager App</h3>
+                        <p>Interactive task management with drag-drop, click events, and keyboard shortcuts.</p>
+                        <button class="project-btn">View Project</button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background-image: url('images/Music=Player.jpg')"></div>
+                    <div class="project-content">
+                        <h3>Music Player</h3>
+                        <p>Custom audio player with keyboard controls and playback event handlers.</p>
+                        <button class="project-btn">View Project</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Featured Video Section -->
+    <section id="video" class="video-section">
+        <div class="container">
+            <h2>Featured Video</h2>
+            <div class="video-container">
+                <video id="featured-video" controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-info">
+                    <h3>The Butterfly Die</h3>
+                    <p>The Big Daddy Rabbit is Watching The Butterfly fly until she dies.</p>
+                    <p class="video-status" id="video-status">Video is currently out of view</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>HTML5</h3>
+                    <p>Semantic markup and accessibility</p>
+                </div>
+                <div class="skill-card">
+                    <h3>CSS3</h3>
+                    <p>Animations, Flexbox, Grid, Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p>Event handling, DOM manipulation, ES6+</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Event APIs</h3>
+                    <p>Scroll, Click, Keyboard, IntersectionObserver</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Responsive Design</h3>
+                    <p>Mobile-first approach, Media queries</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Web Performance</h3>
+                    <p>Optimization and best practices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <p>Email: pelesoresreggienino@google.com</p>
+                <p>Phone: 63+ 9519541045 </p>
+                <p>Location: Panglao, Dauis, Bohol</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
